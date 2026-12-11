@@ -50,6 +50,8 @@ Verified so far: 08-19 10:00 +2.26R, 11-10 16:00 +1.52R (blind-day
 fires); 09-02 12:00 by construction (the probe above).
 """
 from typing import Optional
+import os
+
 import pandas as pd
 import numpy as np
 
@@ -210,8 +212,9 @@ def displacement_continuation(df: pd.DataFrame, i: int,
         path = float(np.abs(np.diff(c)).sum())
         eff = leg / path if path > 0 else 0.0
         eff_h1 = _persistence(c, 4)
-        if abs(eff) < 0.45 and abs(eff_h1) < 0.45:
-            return _bail(f"eff {eff:.2f}/H1 {eff_h1:.2f} < 0.45")
+        _min_eff = float(os.environ.get("ATLAS_DISP_MIN_EFF", "0.45") or 0.45)
+        if abs(eff) < _min_eff and abs(eff_h1) < 0.45:
+            return _bail(f"eff {eff:.2f}/H1 {eff_h1:.2f} < {_min_eff}")
         direction = "LONG" if leg > 0 else "SHORT"
         _res = _resumption_ok(df, i, direction, float(df["atr"].iloc[i]) or 1.0)
         if _res is not None:
@@ -265,23 +268,67 @@ def displacement_continuation(df: pd.DataFrame, i: int,
                 return _bail("oversized leg without a real pause")
             if direction == "SHORT" and (_ph - l) < 0.8 * atr:
                 return _bail("oversized leg without a real pause")
-        # PULLBACK-LIMIT entry at the pause midpoint (buy the dip inside the
-        # leg, not the spike top). Stop below/above the pause extreme (genuine
-        # invalidation). Reachable: within 0.8 ATR of the close so the resting
-        # order can actually fill instead of becoming a miss.
+        # ── PAUSE CLASSIFICATION (the fake-pause flaw, 118-day forensics) ────
+        # The old builder took "the last 4 bars" as the pause window with the
+        # decision bar INSIDE it. On a still-running leg the window contains
+        # the climax bar itself, so the "pullback limit" staged at/above the
+        # market (ep == decision close on 08-17/08-21/11-25 — instant fills,
+        # zero pullback, zero confirmation) and the stop sat just beyond the
+        # freshest climactic wick — the most-swept price on the tape (09-28
+        # 16:15: +29-pt spike through it).
+        # The tape distinguishes two states, and each has its own honest
+        # entry whose FILL IS THE CONFIRMATION:
+        #   EXTENDING — the leg's close-extreme is the decision bar or one
+        #     bar back: the leg is still running, no pullback exists yet.
+        #     Entry = resume-STOP beyond the pause extreme (a LONG fill
+        #     proves the leg resumed; a SHORT fill proves it broke down).
+        #   PAUSED — the extreme is >= 2 bars old AND the last-4 closes are
+        #     two-sided (at least one up, one down): a real pullback exists.
+        #     Entry = pullback-LIMIT at the pause midpoint that must WAIT
+        #     for a real dip (>= 0.30 ATR below/above the close — never at
+        #     the market).
+        _c16 = c
+        _ext_off = int(np.argmax(c)) if s > 0 else int(np.argmin(c))
+        _ext_age = 15 - _ext_off
+        _w4 = df.iloc[max(0, i - 3):i + 1]
+        _w4_up = int(((_w4["close"] - _w4["open"]) > 0).sum())
+        _w4_dn = int(((_w4["close"] - _w4["open"]) < 0).sum())
+        _extending = (_ext_age <= 1) or (_w4_dn == 0 and s > 0) or (_w4_up == 0 and s < 0)
         _pause_lo = float(np.min(df["low"].iloc[max(0, i - 4):i + 1]))
         _pause_hi = float(np.max(df["high"].iloc[max(0, i - 4):i + 1]))
-        _mid = 0.5 * (_pause_lo + _pause_hi)
-        if direction == "LONG":
-            entry = _mid
-            stop = _pause_lo - 0.15 * atr
-            if not (cl - 0.8 * atr <= entry <= cl + 0.10 * atr):
-                return _bail(f"pullback {entry:.2f} not reachable from {cl:.2f}")
+        if _extending:
+            # RESUME-STOP: rest beyond the pause extreme; the fill is the
+            # resumption evidence itself. Reachable within 0.8 ATR of the
+            # close (it must be hittable on the resumption move).
+            if s > 0:
+                entry = _pause_hi + 0.15 * atr
+                stop = _pause_lo - 0.15 * atr
+                if not (cl <= entry <= cl + 0.8 * atr):
+                    return _bail(f"resume-stop {entry:.2f} not reachable from {cl:.2f}")
+            else:
+                entry = _pause_lo - 0.15 * atr
+                stop = _pause_hi + 0.15 * atr
+                if not (cl - 0.8 * atr <= entry <= cl):
+                    return _bail(f"resume-stop {entry:.2f} not reachable from {cl:.2f}")
+            entry_kind = "DISPLACEMENT_RESUME_STOP"
         else:
+            # PAUSED: true pullback-LIMIT — and it must genuinely WAIT: the
+            # entry sits >= 0.30 ATR below/above the close, so the fill
+            # only happens after a real dip into the pause (a limit at the
+            # market is a chase wearing a limit's clothes).
+            _mid = 0.5 * (_pause_lo + _pause_hi)
             entry = _mid
-            stop = _pause_hi + 0.15 * atr
-            if not (cl - 0.10 * atr <= entry <= cl + 0.8 * atr):
-                return _bail(f"pullback {entry:.2f} not reachable from {cl:.2f}")
+            if s > 0:
+                stop = _pause_lo - 0.15 * atr
+                if not entry <= cl - 0.30 * atr:
+                    return _bail(f"pullback {entry:.2f} at the market from "
+                                 f"{cl:.2f} — no dip to wait for")
+            else:
+                stop = _pause_hi + 0.15 * atr
+                if not entry >= cl + 0.30 * atr:
+                    return _bail(f"pullback {entry:.2f} at the market from "
+                                 f"{cl:.2f} — no bounce to wait for")
+            entry_kind = "DISPLACEMENT_PULLBACK_LIMIT"
         _pool = _liquidity_pool(df, i, entry, atr, s_mat)
         if _pool is not None:
             return _bail(f"resume trigger {entry:.2f} inside the {_pool:.2f} liquidity pool")
@@ -315,13 +362,18 @@ def displacement_continuation(df: pd.DataFrame, i: int,
             "entry_price": round(entry, 2),
             "stop_loss": round(stop, 2),
             "take_profit": round(tp, 2),
-            "entry_kind": "DISPLACEMENT_PULLBACK_LIMIT",
+            "entry_kind": entry_kind,
             "price_action_reason": (
                 f"displacement leg {leg:+.1f} ({abs(leg)/atr:.1f} ATR, "
                 f"eff {eff:.2f}) alive at the close, day net agrees; "
-                f"pullback-limit entry {entry:.2f} (buy the dip inside the leg), "
-                f"stop at the pause extreme {stop:.2f}, target the leg's "
-                f"measured continuation {tp:.2f}"),
+                + (f"leg still EXTENDING (extreme {_ext_age} bars old, "
+                   f"one-sided window) — resume-stop {entry:.2f}, the fill "
+                   f"is the resumption confirmation" if _extending else
+                   f"leg PAUSED (extreme {_ext_age} bars old, two-sided "
+                   f"window) — pullback-limit {entry:.2f} waiting for the "
+                   f"real dip")
+                + f", stop at the pause extreme {stop:.2f}, target the "
+                f"leg's measured continuation {tp:.2f}"),
         }
     except Exception:
         return None
