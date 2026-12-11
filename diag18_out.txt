@@ -1,0 +1,134 @@
+
+============================================================
+DATA LOADER — XAU/USD
+Range: 2026-09-15 -> 2026-09-18
+============================================================
+Primary TF: 384 bars  [2026-09-15 00:00:00+00:00 -> 2026-09-18 23:45:00+00:00]
+HTF:        96 bars  [2026-09-15 00:00:00+00:00 -> 2026-09-18 23:00:00+00:00]
+  Building perception layer ...
+  Building regime layer ...
+  Loading 4H and 5M timeframes for MTF engine ...
+    [MTF] Processing 4H: 18 bars ...
+    [MTF] Processing 1H: 96 bars ...
+    [MTF] Processing 15M: 384 bars ...
+    [MTF] Processing 5M: 865 bars ...
+  MTF engine: 87 context columns attached (4H + 1H + 5M).
+  Computing HTF slope context ...
+  Enhancement layer: 52 CRT columns attached.
+Context pool: 288 bars
+Registry built: 200 levels ({'V': 10, 'SBR': 131, 'A': 8, 'RBS': 51})
+
+=== MORNING WINDOW REPLAY (03:00-11:45 UTC) ===
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[02:45] bar 203 htf=0.615 -> FLAT
+        AV_SWEEP:TRADE dir=None entry=None score=None rr=None exec=MARKET
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[03:00] bar 204 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[03:15] bar 205 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        GATE KILL: in: dir=LONG ep=4335.00954 sl=4339.650210071429 tp=4372.73165 bar_idx=206 path=CRT_RANGE
+        DEFECT: PHANTOM-LIMIT rejected CRT_RANGE LONG ep=4335.01 live=4358.23 adverse=23.22 (5.0R) tp=4372.73 (LOCATION_ABANDONED)
+[03:30] bar 206 htf=0.615 -> FLAT
+        CRT:TRADE dir=LONG entry=4335.00954 score=0.5736542708680966 rr=8.129 exec=MARKET
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[03:45] bar 207 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[04:00] bar 208 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[04:15] bar 209 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[04:30] bar 210 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[04:45] bar 211 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[05:00] bar 212 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[05:15] bar 213 htf=0.615 -> FLAT
+        AV_SWEEP:TRADE dir=None entry=None score=None rr=None exec=MARKET
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[05:30] bar 214 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[05:45] bar 215 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[06:00] bar 216 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[06:15] bar 217 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[06:30] bar 218 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No CRT/APA/baseline candidate — staying flat
+[06:45] bar 219 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,MEMCONT)
+        DEFECT: No structural range for LONG @ bar 220 (CRT/session/swing all unavailable) — staying flat
+[07:00] bar 220 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: No structural range for LONG @ bar 221 (CRT/session/swing all unavailable) — staying flat
+[07:15] bar 221 htf=0.616 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: No structural range for LONG @ bar 222 (CRT/session/swing all unavailable) — staying flat
+[07:30] bar 222 htf=0.617 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT,SYNTH_OPP)
+        DEFECT: No structural range for LONG @ bar 223 (CRT/session/swing all unavailable) — staying flat
+[07:45] bar 223 htf=0.619 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT,SYNTH_OPP)
+        DEFECT: No structural range for LONG @ bar 224 (CRT/session/swing all unavailable) — staying flat
+[08:00] bar 224 htf=0.624 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        GATE KILL: in: dir=LONG ep=4371.385957714286 sl=4378.380131571428 tp=4389.62409 bar_idx=225 path=CRT_RANGE
+        DEFECT: PHANTOM-LIMIT rejected CRT_RANGE LONG ep=4371.39 live=4389.61 adverse=18.22 (2.6R) tp=4389.62 (LOCATION_ABANDONED)
+[08:15] bar 225 htf=0.628 -> FLAT
+        CRT:TRADE dir=LONG entry=4371.385957714286 score=0.3 rr=2.608 exec=MARKET
+        DEFECT: No structural range for LONG @ bar 226 (CRT/session/swing all unavailable) — staying flat
+[08:30] bar 226 htf=0.635 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: Premium/discount gate: LONG on the LONG side
+[08:45] bar 227 htf=0.642 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: No structural range for LONG @ bar 228 (CRT/session/swing all unavailable) — staying flat
+[09:00] bar 228 htf=0.652 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        GATE KILL: in: dir=LONG ep=4387.67424 sl=4382.653310000001 tp=4399.21898 bar_idx=229 path=CRT_RANGE
+[09:15] bar 229 htf=0.652 -> FLAT
+        CRT:TRADE dir=LONG entry=4387.67424 score=0.43130019362018984 rr=4.476 exec=MARKET
+        DEFECT: No structural range for LONG @ bar 230 (CRT/session/swing all unavailable) — staying flat
+[09:30] bar 230 htf=0.652 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: No structural range for LONG @ bar 231 (CRT/session/swing all unavailable) — staying flat
+[09:45] bar 231 htf=0.652 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: No structural range for LONG @ bar 232 (CRT/session/swing all unavailable) — staying flat
+[10:00] bar 232 htf=0.642 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: No structural range for LONG @ bar 233 (CRT/session/swing all unavailable) — staying flat
+[10:15] bar 233 htf=0.631 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+[10:30] bar 234 htf=0.619 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT,TRENDFLIP)
+        GATE KILL: in: dir=LONG ep=4374.947894999999 sl=4372.417050999999 tp=4389.39 bar_idx=235 path=RANGE_FILL
+        DEFECT: PHANTOM-LIMIT rejected RANGE_FILL LONG ep=4374.95 live=4381.19 adverse=6.25 (2.5R) tp=4389.39 (LOCATION_ABANDONED)
+[10:45] bar 235 htf=0.616 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: Campaign dedup: LONG @ 4374.9 already fired — staying flat
+[11:00] bar 236 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: Campaign dedup: LONG @ 4374.9 already fired — staying flat
+[11:15] bar 237 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: Premium/discount gate: SHORT on the SHORT side
+[11:30] bar 238 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT)
+        DEFECT: Path-flip: countertrend forced signal vs 4H BEAR — no valid with-trend retracement, flat
+[11:45] bar 239 htf=0.615 -> FLAT
+        ALL-PATHS-NONE (APA,AV_SWEEP,CRT,EXH_OVERRIDE,MEMCONT,TRENDFLIP)

@@ -1,0 +1,25 @@
+# --- never commit data, outputs, or secrets ---
+probe_out/
+probe_data/
+cache/
+.env
+.env.local
+.vercel/
+__pycache__/
+*.pkl
+*.log
+*.log.*
+.pytest_cache/
+.venv/
+results/
+hf_acc/
+
+# --- scratch probes / one-off analysis scripts ---
+_*.py
+_*.txt
+_*.log
+
+# --- user temp ---
+*.tmp
+.DS_Store
+Thumbs.db

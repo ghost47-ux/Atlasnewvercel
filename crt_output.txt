@@ -1,0 +1,23 @@
+=== CRT LOSS FORENSICS: May 13, 2026 ===
+15M: 384 bars
+4H: 24 bars
+1H: 96 bars
+    [MTF] Processing 4H: 24 bars ...
+    [MTF] Processing 1H: 96 bars ...
+    [MTF] Processing 15M: 384 bars ...
+Data ready: 384 bars, 262 cols (31.3s)
+Registry: 200 levels | Zone engine: 200 active
+Target day: 2026-05-13, session bars: 56
+
+Generated 15 signals (274.1s)
+
+========================================================================================================================
+ALL TRADES — DETAILED
+========================================================================================================================
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\LIVE\Accumulator\crt_loss_investigate.py", line 196, in <module>
+    print(f'\n{win} #{i+1:2d} Bar {t["bar_idx"]:3d} {t["time"][11:16]} {tag:>5s} {t["direction"]:>5s} '
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 2: character maps to <undefined>

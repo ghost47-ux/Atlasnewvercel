@@ -1,0 +1,334 @@
+column,family,dtype,non_null,last_value,refs,files,consumer_files,status
+crt_active,CRT,bool,288,True,40,10,enhancement.py:13;opportunity.py:7;av_vs_crt.py:6;crt_loss_investigate.py:4;debug_av_fire.py:2;diag_crt357.py:2,used
+crt_bar,CRT,float64,141,283.0,4,1,enhancement.py:4,used
+crt_bars_active,CRT,int64,288,4,4,2,enhancement.py:3;diag_crt357.py:1,used
+crt_confidence,CRT,float64,288,0.87134,6,4,enhancement.py:3;fix_enhancement2.py:1;fix_enhancement3.py:1;opportunity.py:1,used
+crt_confluence,CRT,str,288,,11,3,forensic_analysis.py:4;enhancement.py:4;opportunity.py:3,used
+crt_contradiction_evidence,CRT,float64,288,0.0,1,1,enhancement.py:1,used
+crt_csd_bar,CRT,float64,141,284.0,4,1,enhancement.py:4,used
+crt_csd_confirmed,CRT,bool,288,True,9,4,enhancement.py:4;crt_deep_audit.py:2;fix_enhancement3.py:2;opportunity.py:1,used
+crt_csd_poi_high,CRT,float64,141,4326.92334,5,1,enhancement.py:5,used
+crt_csd_poi_low,CRT,float64,141,4318.81595,5,1,enhancement.py:5,used
+crt_csd_quality,CRT,float64,288,0.8657,7,4,enhancement.py:3;opportunity.py:2;fix_enhancement2.py:1;fix_enhancement3.py:1,used
+crt_dir,CRT,float64,141,1.0,17,6,enhancement.py:7;crt_loss_investigate.py:3;opportunity.py:3;diag_crt357.py:2;crt_deep_audit.py:1;direction_probe.py:1,used
+crt_entry_level,CRT,float64,141,4325.82082,42,16,opportunity.py:11;path_plays.py:5;enhancement.py:4;entry_style.py:4;debug_tp.py:3;forensic_analysis.py:3,used
+crt_external_liq,CRT,bool,288,False,6,1,enhancement.py:6,used
+crt_external_pool,CRT,float64,141,4345.94698,10,3,enhancement.py:6;forensic_analysis.py:3;opportunity.py:1,used
+crt_htf_alignment,CRT,float64,288,0.65,7,4,enhancement.py:3;opportunity.py:2;fix_enhancement2.py:1;fix_enhancement3.py:1,used
+crt_htf_at_origin,CRT,float64,141,0.84,7,2,enhancement.py:5;opportunity.py:2,used
+crt_htf_ok,CRT,bool,288,True,6,2,enhancement.py:5;direction_probe.py:1,used
+crt_key_level_fresh,CRT,bool,288,False,12,4,enhancement.py:5;opportunity.py:3;crt_deep_audit.py:2;fix_limit_fill.py:2,used
+crt_key_level_quality,CRT,float64,288,1.0,9,4,enhancement.py:5;opportunity.py:2;fix_enhancement2.py:1;fix_enhancement3.py:1,used
+crt_key_level_type,CRT,str,288,15M_RBS,19,4,forensic_analysis.py:8;enhancement.py:7;crt_deep_audit.py:2;opportunity.py:2,used
+crt_leg_candles,CRT,float64,141,8.0,4,1,enhancement.py:4,used
+crt_leg_displacement_atr,CRT,float64,141,2.79,4,1,enhancement.py:4,used
+crt_leg_mss,CRT,bool,288,False,8,3,enhancement.py:4;fix_enhancement2.py:2;fix_enhancement3.py:2,used
+crt_leg_wick,CRT,float64,141,0.255,4,1,enhancement.py:4,used
+crt_level_target,CRT,float64,47,4334.49511,6,2,enhancement.py:4;opportunity.py:2,used
+crt_micro_bos,CRT,bool,288,False,4,2,enhancement.py:2;opportunity.py:2,used
+crt_micro_bos_bar,CRT,float64,3,,2,1,enhancement.py:2,used
+crt_opp_boundary,CRT,float64,141,4334.49511,10,4,enhancement.py:5;forensic_analysis.py:3;crt_deep_audit.py:1;opportunity.py:1,used
+crt_origin_bar,CRT,float64,141,283.0,7,3,enhancement.py:4;opportunity.py:2;diag_crt357.py:1,used
+crt_poi_high,CRT,float64,141,4326.92334,4,1,enhancement.py:4,used
+crt_poi_low,CRT,float64,141,4318.81595,4,1,enhancement.py:4,used
+crt_positive_evidence,CRT,float64,288,0.0,1,1,enhancement.py:1,used
+crt_range_hi,CRT,float64,141,4334.49511,24,6,crt_loss_investigate.py:8;forensic_analysis.py:6;enhancement.py:5;crt_deep_audit.py:2;opportunity.py:2;debug_tp.py:1,used
+crt_range_lo,CRT,float64,141,4325.82082,24,6,crt_loss_investigate.py:8;forensic_analysis.py:6;enhancement.py:5;crt_deep_audit.py:2;opportunity.py:2;debug_tp.py:1,used
+crt_range_type,CRT,str,288,CANDLE,5,2,enhancement.py:4;opportunity.py:1,used
+crt_reclaim,CRT,bool,288,False,3,1,enhancement.py:3,used
+crt_rejection_reasons,CRT,str,288,,1,1,enhancement.py:1,used
+crt_rr_quality,CRT,float64,288,1.0,7,4,enhancement.py:3;opportunity.py:2;fix_enhancement2.py:1;fix_enhancement3.py:1,used
+crt_score,CRT,float64,141,0.6661,12,3,forensic_analysis.py:6;enhancement.py:5;opportunity.py:1,used
+crt_session_htf,CRT,float64,141,0.5,22,4,enhancement.py:11;opportunity.py:5;diag_crt357.py:4;fix_4_gaps.py:2,used
+crt_session_modifier,CRT,float64,288,0.95,2,1,enhancement.py:2,used
+crt_session_window,CRT,str,288,NEW_YORK,6,1,enhancement.py:6,used
+crt_sniper,CRT,bool,288,False,6,3,enhancement.py:4;crt_deep_audit.py:1;opportunity.py:1,used
+crt_state,CRT,str,288,CSD_CONFIRMED,22,10,enhancement.py:5;crt_deep_audit.py:3;crt_loss_investigate.py:3;diag_crt357.py:2;fix_enhancement2.py:2;fix_warnings.py:2,used
+crt_structural_rr,CRT,float64,141,1.32245,5,2,enhancement.py:4;direction_probe.py:1,used
+crt_structure_quality,CRT,float64,288,0.0,7,4,enhancement.py:3;opportunity.py:2;fix_enhancement2.py:1;fix_enhancement3.py:1,used
+crt_sweep_extreme,CRT,float64,141,4315.18081,11,4,enhancement.py:5;forensic_analysis.py:3;crt_deep_audit.py:2;opportunity.py:1,used
+crt_sweep_quality,CRT,float64,288,0.35488,7,4,enhancement.py:3;opportunity.py:2;fix_enhancement2.py:1;fix_enhancement3.py:1,used
+crt_type,CRT,str,288,CRT_STANDARD,5,1,enhancement.py:5,used
+crt_wait_retest,CRT,bool,288,True,6,1,enhancement.py:6,used
+crt_zone_quality,CRT,float64,288,1.0,9,4,enhancement.py:5;opportunity.py:2;fix_enhancement2.py:1;fix_enhancement3.py:1,used
+body,Candle,float64,288,6.60832,5,3,perception.py:3;probe_inventory.py:1;enhancement.py:1,used
+body_atr,Candle,float64,288,0.54089,11,5,perception.py:4;break_retest.py:3;enhancement.py:2;behavior.py:1;market_read.py:1,used
+body_pct,Candle,float64,288,0.66,1,1,perception.py:1,used
+body_ratio,Candle,float64,288,0.73187,9,4,behavior.py:3;execution.py:3;mtf.py:2;perception.py:1,used
+body_slope_10,Candle,float64,288,-0.08622,0,0,,producer/diagnostic only (no string consumer found)
+body_slope_20,Candle,float64,288,0.04217,0,0,,producer/diagnostic only (no string consumer found)
+body_slope_5,Candle,float64,288,-1.16105,3,1,behavior.py:3,used
+body_z,Candle,float64,288,0.03071,1,1,perception.py:1,used
+range_atr,Candle,float64,288,0.73906,14,5,opportunity.py:4;perception.py:4;break_retest.py:3;execution.py:2;price_action.py:1,used
+range_pct,Candle,float64,288,0.255,1,1,perception.py:1,used
+range_roc,Candle,float64,288,-0.18229,1,1,perception.py:1,used
+range_slope_10,Candle,float64,288,-0.78018,0,0,,producer/diagnostic only (no string consumer found)
+range_slope_20,Candle,float64,288,0.11743,0,0,,producer/diagnostic only (no string consumer found)
+range_slope_5,Candle,float64,288,-1.42261,2,1,behavior.py:2,used
+range_z,Candle,float64,288,-0.32613,1,1,perception.py:1,used
+wick_z,Candle,float64,288,-0.65145,1,1,perception.py:1,used
+htf4_bull,HTF,bool,288,False,53,10,opportunity.py:25;diag_fixc_binding.py:6;av_sweep.py:6;enhancement.py:5;fix_losses.py:3;crt_deep_audit.py:2,used
+htf4_close,HTF,float64,288,4336.54095,2,2,crt_deep_audit.py:1;enhancement.py:1,used
+htf4_open,HTF,float64,288,4336.77719,21,7,enhancement.py:9;narrative_engine.py:4;key_level_registry.py:2;leg_analysis.py:2;state_memory.py:2;crt_deep_audit.py:1,used
+htf_open_dist_atr,HTF,float64,288,-0.69874,1,1,enhancement.py:1,used
+htfopen_setup_long,HTF,bool,288,False,2,1,enhancement.py:2,used
+htfopen_setup_short,HTF,bool,288,False,2,1,enhancement.py:2,used
+mtf_1h_avg_close_pos_10,MTF 1H context,float64,288,0.51229,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_bb_squeeze_score,MTF 1H context,float64,288,0.0,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_body_ratio,MTF 1H context,float64,288,0.44205,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_bos_bear,MTF 1H context,int64,288,0,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_bos_bull,MTF 1H context,int64,288,0,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_close,MTF 1H context,float64,288,4327.45556,8,2,fix_sep9_round2.py:4;opportunity.py:4,used
+mtf_1h_close_pos,MTF 1H context,float64,288,0.55795,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_down_disp_score,MTF 1H context,float64,288,0.86316,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_high,MTF 1H context,float64,288,4337.18067,3,2,apa.py:2;level_reaction.py:1,used
+mtf_1h_kl_resistance,MTF 1H context,float64,288,4329.27478,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_kl_resistance_fresh,MTF 1H context,bool,288,True,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_kl_resistance_type,MTF 1H context,str,288,SBR,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_kl_support,MTF 1H context,float64,228,4324.57159,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_kl_support_fresh,MTF 1H context,bool,288,True,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_kl_support_type,MTF 1H context,str,288,QMR,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_liq_grab_bear,MTF 1H context,bool,288,False,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_liq_grab_bull,MTF 1H context,bool,288,False,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_low,MTF 1H context,float64,288,4315.18081,2,1,apa.py:2,used
+mtf_1h_lower_wick_pct,MTF 1H context,float64,288,0.89474,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_lr_slope_pct,MTF 1H context,float64,288,-0.03907,1,1,apa.py:1,used
+mtf_1h_lr_slope_z,MTF 1H context,float64,288,-1.72069,1,1,market_read.py:1,used
+mtf_1h_main_regime,MTF 1H context,str,288,TRENDING_DOWN,1,1,market_read.py:1,used
+mtf_1h_momentum_fade_score,MTF 1H context,float64,288,0.33158,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_momentum_ratio,MTF 1H context,float64,288,1.31896,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_open,MTF 1H context,float64,288,4337.18067,4,2,fix_sep9_round2.py:2;opportunity.py:2,used
+mtf_1h_price_pos_50,MTF 1H context,float64,288,0.39381,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_sub_classifier,MTF 1H context,str,288,ACCELERATING,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_up_disp_score,MTF 1H context,float64,288,0.25263,0,0,,producer/diagnostic only (no string consumer found)
+mtf_1h_upper_wick_pct,MTF 1H context,float64,288,0.05263,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_avg_close_pos_10,MTF 4H context,float64,288,0.44141,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_bb_squeeze_score,MTF 4H context,float64,288,0.0,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_body_ratio,MTF 4H context,float64,288,0.20125,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_bos_bear,MTF 4H context,int64,288,0,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_bos_bull,MTF 4H context,int64,288,0,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_close,MTF 4H context,float64,288,4336.87522,2,1,fix_crt_htf3.py:2,used
+mtf_4h_close_pos,MTF 4H context,float64,288,0.77965,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_down_disp_score,MTF 4H context,float64,288,0.32609,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_high,MTF 4H context,float64,288,4375.41019,3,2,apa.py:2;enhancement.py:1,used
+mtf_4h_kl_resistance,MTF 4H context,float64,236,4356.50541,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_kl_resistance_fresh,MTF 4H context,bool,288,True,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_kl_resistance_type,MTF 4H context,str,288,SBR,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_kl_support,MTF 4H context,float64,164,,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_kl_support_fresh,MTF 4H context,bool,288,False,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_kl_support_type,MTF 4H context,str,288,,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_liq_grab_bear,MTF 4H context,bool,288,False,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_liq_grab_bull,MTF 4H context,bool,288,False,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_low,MTF 4H context,float64,288,4290.38053,3,2,apa.py:2;enhancement.py:1,used
+mtf_4h_lower_wick_pct,MTF 4H context,float64,288,0.78261,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_lr_slope_pct,MTF 4H context,float64,288,-0.06262,2,2,apa.py:1;scoring.py:1,used
+mtf_4h_lr_slope_z,MTF 4H context,float64,288,-2.09758,1,1,market_read.py:1,used
+mtf_4h_main_regime,MTF 4H context,str,288,TRENDING_DOWN,1,1,market_read.py:1,used
+mtf_4h_momentum_fade_score,MTF 4H context,float64,288,0.95652,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_momentum_ratio,MTF 4H context,float64,44,5.0,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_open,MTF 4H context,float64,288,4329.97887,1,1,fix_crt_htf3.py:1,used
+mtf_4h_price_pos_50,MTF 4H context,float64,288,0.43696,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_sub_classifier,MTF 4H context,str,288,ACCELERATING,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_up_disp_score,MTF 4H context,float64,288,0.91304,0,0,,producer/diagnostic only (no string consumer found)
+mtf_4h_upper_wick_pct,MTF 4H context,float64,288,0.65217,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_avg_close_pos_10,MTF 5M context,float64,288,0.49048,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_bb_squeeze_score,MTF 5M context,float64,288,0.61,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_body_ratio,MTF 5M context,float64,288,0.73571,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_bos_bear,MTF 5M context,int64,288,0,1,1,market_read.py:1,used
+mtf_5m_bos_bull,MTF 5M context,int64,288,0,1,1,market_read.py:1,used
+mtf_5m_close,MTF 5M context,float64,288,4328.89489,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_close_pos,MTF 5M context,float64,288,0.00963,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_down_disp_score,MTF 5M context,float64,288,0.92,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_high,MTF 5M context,float64,288,4336.90962,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_kl_resistance,MTF 5M context,float64,283,4328.97976,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_kl_resistance_fresh,MTF 5M context,bool,288,True,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_kl_resistance_type,MTF 5M context,str,288,SBR,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_kl_support,MTF 5M context,float64,270,4328.03922,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_kl_support_fresh,MTF 5M context,bool,288,True,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_kl_support_type,MTF 5M context,str,288,RBS,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_liq_grab_bear,MTF 5M context,bool,288,False,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_liq_grab_bull,MTF 5M context,bool,288,False,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_low,MTF 5M context,float64,288,4328.81693,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_lower_wick_pct,MTF 5M context,float64,288,0.16,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_lr_slope_pct,MTF 5M context,float64,288,0.00352,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_lr_slope_z,MTF 5M context,float64,288,0.32508,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_main_regime,MTF 5M context,str,288,RANGING,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_momentum_fade_score,MTF 5M context,float64,288,0.2125,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_momentum_ratio,MTF 5M context,float64,282,2.20332,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_open,MTF 5M context,float64,288,4334.84873,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_price_pos_50,MTF 5M context,float64,288,0.45885,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_sub_classifier,MTF 5M context,str,288,BALANCED_ROTATION,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_up_disp_score,MTF 5M context,float64,288,0.2575,0,0,,producer/diagnostic only (no string consumer found)
+mtf_5m_upper_wick_pct,MTF 5M context,float64,288,0.78,0,0,,producer/diagnostic only (no string consumer found)
+close,OHLC,float64,288,4328.24041,588,129,opportunity.py:77;enhancement.py:26;path_plays.py:20;level_reaction.py:18;apa.py:14;av_sweep.py:14,used
+close_pos,OHLC,float64,288,0.03989,8,5,behavior.py:2;mtf.py:2;perception.py:2;execution.py:1;market_read.py:1,used
+high,OHLC,float64,288,4336.90962,549,119,opportunity.py:87;level_reaction.py:30;av_sweep.py:25;state_memory.py:20;pa_tape_study.py:16;behavior.py:16,used
+low,OHLC,float64,288,4327.8802,561,119,opportunity.py:84;level_reaction.py:33;av_sweep.py:25;state_memory.py:21;pa_tape_study.py:16;behavior.py:16,used
+lower_wick,OHLC,float64,288,0.36021,2,1,perception.py:2,used
+lower_wick_atr,OHLC,float64,288,0.02948,3,2,perception.py:2;behavior.py:1,used
+lower_wick_body,OHLC,float64,288,0.05451,2,2,behavior.py:1;perception.py:1,used
+lower_wick_pct,OHLC,float64,288,0.125,4,3,mtf.py:2;behavior.py:1;perception.py:1,used
+lower_wick_range,OHLC,float64,288,0.03989,2,2,behavior.py:1;perception.py:1,used
+open,OHLC,float64,288,4334.84873,268,90,opportunity.py:27;level_reaction.py:13;key_level_registry.py:11;apa.py:10;av_sweep.py:10;behavior.py:10,used
+open_pos,OHLC,float64,288,0.77176,1,1,perception.py:1,used
+_zone_available,Other,bool,288,True,2,1,regime.py:2,used
+_zone_proximity,Other,float64,288,0.5,1,1,regime.py:1,used
+apa_bos_count,Other,int64,288,6,2,2,forensic_analysis.py:1;enhancement.py:1,used
+apa_direction,Other,str,288,LONG,2,2,forensic_analysis.py:1;enhancement.py:1,used
+apa_htf_context,Other,str,288,,2,2,forensic_analysis.py:1;enhancement.py:1,used
+apa_poi,Other,float64,96,4322.86965,1,1,enhancement.py:1,used
+apa_state,Other,str,288,TRIGGERED,4,2,forensic_analysis.py:3;enhancement.py:1,used
+avg_body_atr_10,Other,float64,288,0.59967,1,1,behavior.py:1,used
+avg_body_atr_20,Other,float64,288,0.52782,0,0,,producer/diagnostic only (no string consumer found)
+avg_body_atr_5,Other,float64,288,0.62476,2,1,behavior.py:2,used
+avg_close_pos_10,Other,float64,288,0.414,7,3,execution.py:3;behavior.py:2;mtf.py:2,used
+avg_close_pos_20,Other,float64,288,0.4581,0,0,,producer/diagnostic only (no string consumer found)
+avg_close_pos_5,Other,float64,288,0.42136,2,1,behavior.py:2,used
+avg_fade_10,Other,float64,288,0.5405,0,0,,producer/diagnostic only (no string consumer found)
+avg_fade_20,Other,float64,288,0.5125,0,0,,producer/diagnostic only (no string consumer found)
+avg_fade_5,Other,float64,288,0.516,0,0,,producer/diagnostic only (no string consumer found)
+avg_wick_atr_10,Other,float64,288,0.52527,1,1,behavior.py:1,used
+avg_wick_atr_20,Other,float64,288,0.49596,0,0,,producer/diagnostic only (no string consumer found)
+avg_wick_atr_5,Other,float64,288,0.31245,1,1,behavior.py:1,used
+candle_dir,Other,float64,288,-1.0,5,2,behavior.py:3;perception.py:2,used
+chase_long,Other,bool,288,False,2,1,enhancement.py:2,used
+chase_short,Other,bool,288,True,2,1,enhancement.py:2,used
+datetime,Other,"datetime64[us, UTC]",288,2026-09-22 15:30:00+00:00,690,91,level_reaction.py:46;enhancement.py:33;opportunity.py:27;deep_audit.py:26;fix_warnings.py:25;data_loader.py:22,used
+dir_bias,Other,float64,288,0.4375,25,11,direction_probe.py:5;direction_test.py:4;opportunity.py:4;direction_audit.py:3;fast_parity.py:2;state_memory.py:2,used
+disp_pct,Other,float64,288,0.255,6,4,behavior.py:2;execution.py:2;market_read.py:1;perception.py:1,used
+down_disp_score,Other,float64,288,0.82,7,5,enhancement.py:2;mtf.py:2;behavior.py:1;execution.py:1;perception.py:1,used
+eqh_dist_atr,Other,float64,288,0.58821,1,1,enhancement.py:1,used
+eqh_pool,Other,bool,288,False,6,3,liquidity.py:4;key_level_registry.py:1;perception.py:1,used
+eql_dist_atr,Other,float64,286,0.406,1,1,enhancement.py:1,used
+eql_pool,Other,bool,288,False,6,3,liquidity.py:4;key_level_registry.py:1;perception.py:1,used
+fractal,Other,str,288,neutral,8,1,enhancement.py:8,used
+full_range,Other,float64,288,9.02942,5,2,perception.py:4;enhancement.py:1,used
+kl_qmr_resistance,Other,float64,51,,2,1,key_levels.py:2,used
+kl_qmr_support,Other,float64,30,,2,1,key_levels.py:2,used
+kl_resistance,Other,float64,275,4328.5707,3,2,key_levels.py:2;mtf.py:1,used
+kl_resistance_fresh,Other,bool,288,True,3,2,key_levels.py:2;mtf.py:1,used
+kl_resistance_tests,Other,int64,288,0,2,1,key_levels.py:2,used
+kl_resistance_type,Other,str,288,SBR,3,2,key_levels.py:2;mtf.py:1,used
+kl_support,Other,float64,239,4326.99619,6,3,level_reaction.py:3;key_levels.py:2;mtf.py:1,used
+kl_support_fresh,Other,bool,288,True,3,2,key_levels.py:2;mtf.py:1,used
+kl_support_tests,Other,int64,288,0,4,2,key_levels.py:2;level_reaction.py:2,used
+kl_support_type,Other,str,288,OC,3,2,key_levels.py:2;mtf.py:1,used
+last_swing_high,Other,float64,288,4345.94698,8,5,execution.py:3;perception.py:2;fast_parity.py:1;market_read.py:1;opportunity.py:1,used
+last_swing_low,Other,float64,288,4315.18081,8,5,execution.py:3;perception.py:2;fast_parity.py:1;market_read.py:1;opportunity.py:1,used
+liq_grab_bear,Other,bool,288,False,11,6,liquidity.py:4;enhancement.py:2;mtf.py:2;decision.py:1;market_read.py:1;regime.py:1,used
+liq_grab_bull,Other,bool,288,False,11,6,liquidity.py:4;enhancement.py:2;mtf.py:2;decision.py:1;market_read.py:1;regime.py:1,used
+lr_align_long,Other,float64,288,0.79986,3,2,behavior.py:2;perception.py:1,used
+lr_align_short,Other,float64,288,0.20014,3,2,behavior.py:2;perception.py:1,used
+lr_slope_pct,Other,float64,288,0.01473,21,9,opportunity.py:5;deep_audit.py:4;choch_confluence.py:4;mtf.py:2;perception.py:2;diag_feature_matrix.py:1,used
+lr_slope_pct_rank,Other,float64,288,0.86,7,3,opportunity.py:4;state_memory.py:2;perception.py:1,used
+lr_slope_z,Other,float64,288,1.15451,7,6,mtf.py:2;behavior.py:1;decision.py:1;execution.py:1;perception.py:1;scoring.py:1,used
+m5_bos_bear,Other,bool,288,False,1,1,mtf5_analysis.py:1,used
+m5_bos_bull,Other,bool,288,False,1,1,mtf5_analysis.py:1,used
+m5_bsl_sweep,Other,bool,288,False,4,3,opportunity.py:2;market_read.py:1;mtf5_analysis.py:1,used
+m5_liq_sweep_score,Other,float64,288,0.0,5,2,opportunity.py:4;mtf5_analysis.py:1,used
+m5_mss,Other,int64,288,0,1,1,mtf5_analysis.py:1,used
+m5_nearest_resistance,Other,float64,245,4337.33889,9,2,opportunity.py:6;enhancement.py:3,used
+m5_nearest_support,Other,float64,224,4318.40725,9,2,opportunity.py:6;enhancement.py:3,used
+m5_resistance_dist_atr,Other,float64,245,1.45519,7,2,opportunity.py:4;enhancement.py:3,used
+m5_resistance_touches,Other,int64,288,34,8,3,opportunity.py:4;enhancement.py:3;contact_tier.py:1,used
+m5_ssl_sweep,Other,bool,288,False,4,3,opportunity.py:2;market_read.py:1;mtf5_analysis.py:1,used
+m5_stack_events,Other,str,288,,1,1,mtf5_analysis.py:1,used
+m5_support_dist_atr,Other,float64,224,1.80738,7,2,opportunity.py:4;enhancement.py:3,used
+m5_support_touches,Other,int64,288,32,8,3,opportunity.py:4;enhancement.py:3;contact_tier.py:1,used
+main_regime,Other,str,288,TRENDING_UP,89,44,opportunity.py:14;level_reaction.py:8;signal_relay.py:4;execution.py:4;path_plays.py:4;deep_audit.py:3,used
+mkt_mode,Other,str,288,RANGE,80,33,opportunity.py:17;direction_probe.py:5;direction_audit.py:4;direction_test.py:4;anchor_probe.py:2;fast_parity.py:2,used
+momentum_fade_score,Other,float64,288,0.635,12,7,behavior.py:2;enhancement.py:2;execution.py:2;mtf.py:2;perception.py:2;decision.py:1,used
+momentum_ratio,Other,float64,288,0.99495,5,4,mtf.py:2;behavior.py:1;execution.py:1;perception.py:1,used
+mss,Other,int64,288,0,8,7,turning_point.py:2;apa.py:1;choch_confluence.py:1;market_read.py:1;perception.py:1;regime.py:1,used
+na_bear_bot,Other,float64,87,,3,1,enhancement.py:3,used
+na_bear_dist,Other,float64,87,,3,1,enhancement.py:3,used
+na_bear_top,Other,float64,87,,3,1,enhancement.py:3,used
+na_bull_bot,Other,float64,36,,2,1,enhancement.py:2,used
+na_bull_dist,Other,float64,36,,2,1,enhancement.py:2,used
+na_bull_top,Other,float64,36,,2,1,enhancement.py:2,used
+narr_conf,Other,float64,288,0.65,11,1,enhancement.py:11,used
+narr_dir,Other,float64,288,1.0,13,4,enhancement.py:9;state_memory.py:2;fast_parity.py:1;memory_store.py:1,used
+narr_mult,Other,float64,288,0.95,4,1,enhancement.py:4,used
+narr_score,Other,float64,288,0.6175,7,1,enhancement.py:7,used
+narrative,Other,str,288,RECLAIM_DISPLACEMENT,34,14,enhancement.py:10;opportunity.py:4;backtest.py:3;key_level_registry.py:3;deep_audit.py:2;fast_parity.py:2,used
+nb_bear_bot,Other,float64,28,,2,1,enhancement.py:2,used
+nb_bear_dist,Other,float64,28,,2,1,enhancement.py:2,used
+nb_bear_top,Other,float64,28,,2,1,enhancement.py:2,used
+nb_bull_bot,Other,float64,26,,3,1,enhancement.py:3,used
+nb_bull_dist,Other,float64,26,,3,1,enhancement.py:3,used
+nb_bull_top,Other,float64,26,,3,1,enhancement.py:3,used
+near_round_number,Other,bool,288,False,1,1,perception.py:1,used
+net_dir_10,Other,float64,288,-0.4,3,2,behavior.py:2;scoring.py:1,used
+net_dir_20,Other,float64,288,0.0,1,1,scoring.py:1,used
+net_dir_5,Other,float64,288,-0.2,7,2,behavior.py:6;scoring.py:1,used
+price_pos_20,Other,float64,288,0.50524,2,2,execution.py:1;scoring.py:1,used
+price_pos_50,Other,float64,288,0.65475,8,3,execution.py:3;scoring.py:3;mtf.py:2,used
+price_roc,Other,float64,288,-0.0028,1,1,perception.py:1,used
+price_z,Other,float64,288,-0.71972,5,3,behavior.py:2;enhancement.py:2;perception.py:1,used
+retracement_depth,Other,float64,288,0.49476,2,2,perception.py:1;structure.py:1,used
+round_number_dist_atr,Other,float64,288,1.78103,2,1,perception.py:2,used
+round_number_level,Other,float64,288,4350.0,6,3,execution.py:4;liquidity.py:1;perception.py:1,used
+smc_n_breaker,Other,int64,288,22,1,1,enhancement.py:1,used
+smc_n_eqh_eql,Other,int64,288,91,1,1,enhancement.py:1,used
+smc_n_fvg,Other,int64,288,39,1,1,enhancement.py:1,used
+smc_n_ob,Other,int64,288,12,1,1,enhancement.py:1,used
+sp_align,Other,int64,288,0,1,1,trend_spine.py:1,used
+sp_b15,Other,int64,288,0,5,2,trend_spine.py:4;level_reaction.py:1,used
+sp_b1h,Other,int64,288,0,5,3,trend_spine.py:3;market_read.py:1;opportunity.py:1,used
+sp_b4h,Other,int64,288,-1,7,3,opportunity.py:5;market_read.py:1;trend_spine.py:1,used
+sp_b5,Other,int64,288,0,1,1,trend_spine.py:1,used
+sp_bias,Other,float64,288,-0.125,1,1,trend_spine.py:1,used
+sp_eff,Other,float64,288,0.13311,1,1,trend_spine.py:1,used
+sp_exhaust,Other,int64,288,0,6,2,opportunity.py:4;trend_spine.py:2,used
+sp_leg_hi,Other,float64,288,4345.94698,1,1,trend_spine.py:1,used
+sp_leg_lo,Other,float64,288,4290.38053,1,1,trend_spine.py:1,used
+sp_phase,Other,float64,288,0.31866,4,2,staircase.py:2;trend_spine.py:2,used
+sp_regime,Other,str,288,ROTATION,1,1,trend_spine.py:1,used
+sp_zone_hi,Other,float64,288,4334.44584,2,1,trend_spine.py:2,used
+sp_zone_lo,Other,float64,288,4290.38053,2,1,trend_spine.py:2,used
+strong_high,Other,float64,288,4355.77888,11,8,opportunity.py:3;perception.py:2;fast_parity.py:1;decision.py:1;liquidity.py:1;market_read.py:1,used
+strong_low,Other,float64,288,4290.38053,10,7,opportunity.py:3;perception.py:2;fast_parity.py:1;decision.py:1;liquidity.py:1;market_read.py:1,used
+structural_resistance_score,Other,float64,288,0.35673,4,3,enhancement.py:2;perception.py:1;structure.py:1,used
+structural_support_score,Other,float64,288,0.28743,4,3,enhancement.py:2;perception.py:1;structure.py:1,used
+total_wick,Other,float64,288,2.4211,2,1,perception.py:2,used
+total_wick_atr,Other,float64,288,0.19817,3,1,perception.py:3,used
+up_disp_score,Other,float64,288,0.265,7,5,enhancement.py:2;mtf.py:2;behavior.py:1;execution.py:1;perception.py:1,used
+upper_wick,Other,float64,288,2.06089,2,1,perception.py:2,used
+upper_wick_atr,Other,float64,288,0.16868,3,2,perception.py:2;behavior.py:1,used
+upper_wick_body,Other,float64,288,0.31186,2,2,behavior.py:1;perception.py:1,used
+upper_wick_pct,Other,float64,288,0.415,4,3,mtf.py:2;behavior.py:1;perception.py:1,used
+upper_wick_range,Other,float64,288,0.22824,2,2,behavior.py:1;perception.py:1,used
+width_pct_reg,Other,float64,288,0.69,3,2,deep_audit.py:2;regime.py:1,used
+pdh,Prior day,float64,288,4384.52529,36,17,opportunity.py:14;av_sweep.py:3;decision.py:2;leg_analysis.py:2;narrative_engine.py:2;perception.py:2,used
+pdl,Prior day,float64,288,4321.23191,35,16,opportunity.py:14;av_sweep.py:3;decision.py:2;leg_analysis.py:2;narrative_engine.py:2;perception.py:2,used
+regime_dir,Regime,str,288,UP,1,1,regime.py:1,used
+regime_score,Regime,float64,288,0.62,25,20,level_reaction.py:4;fast_parity.py:3;_smoke.py:1;analyze_losses.py:1;crt_forensic_fast.py:1;crt_loss_investigate.py:1,used
+sub_classifier,Regime,str,288,TRENDING,107,48,opportunity.py:18;execution.py:11;level_reaction.py:8;backtest.py:6;signal_relay.py:4;path_plays.py:4,used
+fvg_bear,SMC zone,bool,288,False,1,1,perception.py:1,used
+fvg_bear_bot,SMC zone,float64,14,,4,2,opportunity.py:2;perception.py:2,used
+fvg_bear_mid,SMC zone,float64,14,,2,1,perception.py:2,used
+fvg_bear_size,SMC zone,float64,288,0.0,1,1,perception.py:1,used
+fvg_bear_top,SMC zone,float64,14,,7,4,execution.py:2;perception.py:2;reentry.py:2;opportunity.py:1,used
+fvg_bull,SMC zone,bool,288,False,1,1,perception.py:1,used
+fvg_bull_bot,SMC zone,float64,15,,7,4,execution.py:2;perception.py:2;reentry.py:2;opportunity.py:1,used
+fvg_bull_mid,SMC zone,float64,15,,2,1,perception.py:2,used
+fvg_bull_size,SMC zone,float64,288,0.0,1,1,perception.py:1,used
+fvg_bull_top,SMC zone,float64,15,,4,2,opportunity.py:2;perception.py:2,used
+fvg_proximity_long,SMC zone,float64,288,0.899,6,5,execution.py:2;decision.py:1;perception.py:1;scoring.py:1;structure.py:1,used
+fvg_proximity_short,SMC zone,float64,288,0.7824,6,5,execution.py:2;decision.py:1;perception.py:1;scoring.py:1;structure.py:1,used
+session_high,Session,float64,288,4345.94698,15,11,opportunity.py:3;leg_analysis.py:2;perception.py:2;fast_parity.py:1;enhancement.py:1;key_level_registry.py:1,used
+session_label,Session,str,288,ny_main,33,20,fast_parity.py:3;_smoke.py:2;diag_fixc_trace.py:2;diag_sep18_morning.py:2;live_bot.py:2;probe_replay.py:2,used
+session_low,Session,float64,288,4315.18081,15,11,opportunity.py:3;leg_analysis.py:2;perception.py:2;fast_parity.py:1;enhancement.py:1;key_level_registry.py:1,used
+session_weight,Session,float64,288,0.65,3,2,perception.py:2;behavior.py:1,used
+bos_bear,Structure,int64,288,0,20,8,enhancement.py:6;key_level_registry.py:4;execution.py:3;apa.py:2;mtf.py:2;market_read.py:1,used
+bos_bull,Structure,int64,288,0,20,8,enhancement.py:6;key_level_registry.py:4;execution.py:3;apa.py:2;mtf.py:2;market_read.py:1,used
+swing_high,Structure,bool,288,False,7,6,perception.py:2;anticipatory_limit.py:1;entry_intel.py:1;entry_style.py:1;regime.py:1;structure.py:1,used
+swing_high_level,Structure,float64,45,,30,11,opportunity.py:6;liquidity.py:4;perception.py:4;enhancement.py:3;execution.py:2;leg_analysis.py:2,used
+swing_low,Structure,bool,288,False,7,6,perception.py:2;anticipatory_limit.py:1;entry_intel.py:1;entry_style.py:1;regime.py:1;structure.py:1,used
+swing_low_level,Structure,float64,45,,28,11,opportunity.py:6;liquidity.py:4;enhancement.py:3;perception.py:3;execution.py:2;leg_analysis.py:2,used
+slope_pct_reg,Trend,float64,288,0.58,5,2,deep_audit.py:4;regime.py:1,used
+atr,Volatility,float64,288,12.21745,222,76,opportunity.py:26;enhancement.py:13;forensic_analysis.py:12;narrative_engine.py:8;leg_analysis.py:7;perception.py:7,used
+bb_expansion_score,Volatility,float64,288,0.69,1,1,perception.py:1,used
+bb_squeeze_score,Volatility,float64,288,0.31,11,6,execution.py:4;behavior.py:2;mtf.py:2;decision.py:1;perception.py:1;scoring.py:1,used
+bb_width,Volatility,float64,288,0.00785,1,1,perception.py:1,used
+bb_width_pct,Volatility,float64,288,0.69,5,4,leg_analysis.py:2;enhancement.py:1;execution.py:1;perception.py:1,used
