@@ -17,7 +17,7 @@ SOLUTION — two-tier persistence
 ===============================
 L1 (fast, warm path): /tmp/atlas-memory.json — survives warm invocations,
    zero network cost. Read on process start, written after every cycle.
-L2 (durable, cold-start path): Supabase `atlas_bot_memory` table — a single
+L2 (durable, cold-start path): Supabase `bybit_bot_memory` table (env: ATLAS_MEMORY_TABLE) — a single
    row per bot identity holding the serialized memory. Read once on cold
    start (only when L1 misses), written after every cycle that produced or
    consumed memory. This is the same DB the relay already uses, so no new
@@ -61,6 +61,7 @@ _MEMORY_ROW_KEY = (os.environ.get("ATLAS_MEMORY_KEY", "") or "atlas-xauusd-fx-cf
 
 _SAVE_COOLDOWN_S = 20          # throttle L2 writes (L1 writes are always cheap)
 _last_l2_save_ts = 0.0
+_MEMORY_TABLE = (os.environ.get("ATLAS_MEMORY_TABLE", "") or "bybit_bot_memory").strip("$")
 
 
 def _l2_enabled() -> bool:
@@ -164,7 +165,7 @@ def _l2_read() -> Optional[dict]:
         return None
     try:
         import requests
-        url = f"{_SUPABASE_URL}/rest/v1/atlas_bot_memory"
+        url = f"{_SUPABASE_URL}/rest/v1/{_MEMORY_TABLE}"
         resp = requests.get(
             url,
             params={"key": f"eq.{_MEMORY_ROW_KEY}", "select": "memory"},
@@ -190,7 +191,7 @@ def _l2_write(data: dict) -> bool:
     global _last_l2_save_ts
     try:
         import requests
-        url = f"{_SUPABASE_URL}/rest/v1/atlas_bot_memory"
+        url = f"{_SUPABASE_URL}/rest/v1/{_MEMORY_TABLE}"
         payload = {
             "key": _MEMORY_ROW_KEY,
             "memory": data,

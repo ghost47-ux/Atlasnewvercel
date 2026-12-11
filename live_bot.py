@@ -617,7 +617,7 @@ def _run_session_analysis(
 
     logger.info(
         f"[Engine] Signal generated: {trade['direction']} @ {trade['entry_price']:.2f} "
-        f"| score={trade['opportunity_score']:.3f} | tier={trade.get('setup_tier','?')} "
+        f"| score={float(trade.get('opportunity_score') or 0.0):.3f} | tier={trade.get('setup_tier','?')} "
         f"| bar_time={trade.get('bar_time')}"
     )
     return trade

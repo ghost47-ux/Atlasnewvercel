@@ -113,6 +113,14 @@ def range_fade(df, i: int, memory=None) -> Optional[dict]:
             "setup_path": "RANGE_FADE",
             "setup_tier": "B",
             "execution_type": "LIMIT",
+            # scoring contract: downstream consumers (live journal, Bybit
+            # execution planner) read these off every candidate — the wick
+            # rejection off a defended boundary with a ≥1.0R midpoint target
+            # is a B-tier setup.
+            "opportunity_score": 0.62 if aligned else 0.58,
+            "setup_state": "SCORED",
+            "setup_quality": 4 if aligned else 3,
+            "bar_time": str(df["datetime"].iloc[i]) if "datetime" in df.columns else None,
             "entry_price": round(entry, 2),
             "stop_loss": round(stop, 2),
             "take_profit": round(tp, 2),
